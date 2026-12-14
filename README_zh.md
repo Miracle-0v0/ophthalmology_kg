@@ -169,20 +169,6 @@ python scripts/run_pipeline.py stats --a results/cf_gen_Base_ctx.jsonl --b resul
 
 ---
 
-## 引用
-
-如果本代码或眼科知识图谱对你的研究有帮助，请引用：
-
-```bibtex
-@article{xu2026faithfulness,
-  title   = {Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs},
-  author  = {Xu, Yuyang and Wang, Junlin and Wu, Wangchao and Chen, Guanlin},
-  journal = {International Journal of Medical Informatics},
-  year    = {2026},
-  note    = {Under review}
-}
-```
-
 ## 开源协议
 
 本项目基于 [Apache License 2.0](./LICENSE) 开源协议发布。

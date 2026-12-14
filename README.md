@@ -169,20 +169,6 @@ python scripts/run_pipeline.py stats --a results/cf_gen_Base_ctx.jsonl --b resul
 
 ---
 
-## Citation
-
-If you use this codebase or the ophthalmology knowledge graph in your research, please cite:
-
-```bibtex
-@article{xu2026faithfulness,
-  title   = {Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs},
-  author  = {Xu, Yuyang and Wang, Junlin and Wu, Wangchao and Chen, Guanlin},
-  journal = {International Journal of Medical Informatics},
-  year    = {2026},
-  note    = {Under review}
-}
-```
-
 ## License
 
 This project is licensed under the [Apache License 2.0](./LICENSE).
