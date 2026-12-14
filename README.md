@@ -183,6 +183,6 @@ If you use this codebase or the ophthalmology knowledge graph in your research, 
 }
 ```
 
-## Funding
+## License
 
-This work was supported by the Scientific Research Cultivation Program of Hangzhou City University (Grant No. X-202601).
+This project is licensed under the [Apache License 2.0](./LICENSE).

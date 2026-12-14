@@ -183,6 +183,6 @@ python scripts/run_pipeline.py stats --a results/cf_gen_Base_ctx.jsonl --b resul
 }
 ```
 
-## 基金资助
+## 开源协议
 
-本研究获得浙大城市学院科研培育项目（项目编号：X-202601）资助。
+本项目基于 [Apache License 2.0](./LICENSE) 开源协议发布。
