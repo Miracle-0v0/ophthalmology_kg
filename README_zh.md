@@ -4,13 +4,6 @@
   <a href="./README.md">English</a> | <b>简体中文</b>
 </p>
 
-本仓库为论文 **《Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs》** 的官方代码与眼科知识图谱发布仓库：
-
-> **Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs**  
-> Yuyang Xu\*，Junlin Wang\*，Wangchao Wu\*，Guanlin Chen†  
-> *浙大城市学院（Hangzhou City University），浙江杭州*  
-> （\* 共同第一作者，† 通讯作者：`chenguanlin@hzcu.edu.cn`）
-
 ---
 
 ## 研究概述

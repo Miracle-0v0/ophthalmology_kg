@@ -4,13 +4,6 @@
   <b>English</b> | <a href="./README_zh.md">简体中文</a>
 </p>
 
-Official code and ophthalmology knowledge graph release for:
-
-> **Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs**  
-> Yuyang Xu\*, Junlin Wang\*, Wangchao Wu\*, Guanlin Chen†  
-> *Hangzhou City University, Hangzhou, Zhejiang, China*  
-> (\* Equal contribution, † Corresponding author: `chenguanlin@hzcu.edu.cn`)
-
 ---
 
 ## Overview
