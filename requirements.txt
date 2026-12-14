@@ -1,0 +1,10 @@
+# Data synthesis, KG loading, span extraction, and statistical analysis:
+numpy>=1.24
+
+# Training and inference (GPU required; no trl dependency):
+torch>=2.1
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.34
+bitsandbytes>=0.43  # Optional: only needed when running with --qlora (4-bit NF4)

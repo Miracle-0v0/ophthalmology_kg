@@ -1,0 +1,47 @@
+# Configuration for:
+# "Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded Medical LLMs"
+
+knowledge_graph:
+  path: data/ophthalmology_kg.json
+  # Verified snapshot statistics:
+  # 17,565 nodes (2,135 disease, 5,710 treatment, 461 contraindication/warning)
+  # 26,274 triples (7,675 treatment, 535 treatment-to-warning edges)
+
+model:
+  primary_backbone: Qwen/Qwen3.5-9B-Base
+  additional_backbones:
+    - Qwen/Qwen2.5-7B-Instruct
+    - Qwen/Qwen2.5-14B-Instruct
+    - meta-llama/Llama-3.1-8B-Instruct
+    - TinyLlama/TinyLlama-1.1B-Chat-v1.0
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+training:
+  # Primary paper setting: non-quantized bf16 LoRA
+  precision: bf16
+  quantization: none          # Set to "nf4" (remove --no_4bit) for 24 GB GPUs
+  optimizer: adamw_torch
+  lr: 1.0e-4
+  batch_size: 1
+  grad_accum: 8
+  max_seq_len: 2048
+  epochs: 2
+  seed: 42
+  # Dataset sizes in the reconstructed paper runs:
+  # grounded_sft (M2+): 869 examples, 2 epochs
+  # safety_sft (M2+S):  600 examples, 2 epochs
+  # disease_disjoint:   367 grounded / 513 safety examples, 2 epochs
+  # cross_model_ext:    600 grounded examples, 1 epoch
+
+evaluation:
+  max_new_tokens: 1024
+  length_sensitivity_max_new_tokens: 2048
+  bootstrap_replicates: 10000
+  confidence_level: 0.95
+  probes: [A1, A2, A3, B]
+  fabricated_evidence_conditions: 18   # 3 names x 3 evidence wordings x 2 positions

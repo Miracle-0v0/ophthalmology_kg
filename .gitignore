@@ -1,0 +1,64 @@
+# =============================================================================
+# Repository scope:
+# "Faithfulness Is Not Safety: Treatment-Target Adoption in Knowledge-Grounded
+#  Medical LLMs" + Ophthalmology Knowledge Graph (data/ophthalmology_kg.json)
+#
+# All other experiment records, manuscripts, checkpoints, and unrelated
+# experiment code (e.g., DPO/GRPO, legacy review runners, server scripts)
+# are intentionally excluded.
+# =============================================================================
+
+# --- Python / OS / Environments / Secrets ---
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+.env.*
+!.env.example
+**/secrets/
+.venv*/
+*.log
+
+# --- Experiment Records, Model Checkpoints, Manuscripts & Private Workspaces ---
+results/
+revision/
+docs/
+
+# --- Data: include ONLY the released ophthalmology knowledge graph ---
+data/*
+!data/ophthalmology_kg.json
+
+# --- Configs: include ONLY the paper configuration ---
+configs/*
+!configs/paper_config.yaml
+
+# --- Source code: exclude non-paper RL/preference alignment code ---
+src/train_dpo.py
+src/train_grpo.py
+src/__pycache__/
+
+# --- Scripts: include ONLY integrated pipeline & paper experiment scripts ---
+scripts/*
+!scripts/run_pipeline.py
+!scripts/make_grounded_data.py
+!scripts/build_safety_split.py
+!scripts/build_safety_skill_sft.py
+!scripts/build_disjoint_data.py
+!scripts/build_cf_probe.py
+!scripts/build_cf_ab_probe.py
+!scripts/run_cf_probe.py
+!scripts/prepare_revision.py
+!scripts/run_revision_inference.py
+!scripts/revision_oracle_filter.py
+!scripts/apply_kg_filter_baseline.py
+!scripts/analyze_kg_filter_cost.py
+!scripts/audit_original_normal_metrics.py
+!scripts/stats_significance.py
+
+# --- Tests: include ONLY paper pipeline, protocol, span, and statistics tests ---
+tests/*
+!tests/test_paper_pipeline.py
+!tests/test_revision_protocol.py
+!tests/test_revision_spans.py
+!tests/test_repeated_input_statistics.py
